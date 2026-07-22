@@ -1,0 +1,146 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.box {
+    display: block;
+    width: 50vw;
+    max-width: 600px;
+    min-width: 280px;
+    border: 12px solid;
+    border-color: rgb(189, 54, 20);
+    background-color: rgb(239, 168, 168);
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.ct {
+    color: rgb(255, 254, 254);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 0;
+}
+
+.counter {
+    font-size: clamp(2rem, 8vw, 4rem);
+    font-weight: bold;
+}
+
+.num {
+    color: rgb(255, 254, 254);
+    text-align: center;
+    font-size: clamp(4rem, 15vw, 10rem);
+    line-height: 1.1;
+}
+
+.btns {
+    text-align: center;
+    padding: 12px;
+    padding-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn {
+    padding: 10px 20px;
+    color: antiquewhite;
+    border-radius: 8px;
+    border: 3px solid rgb(0, 0, 0);
+    font-size: clamp(0.9rem, 2.5vw, 1.25rem);
+    min-width: 100px;
+    flex: 1 1 auto;
+    max-width: 160px;
+    cursor: pointer;
+    transition: color 0.5s, background-color 0.5s;
+    background-color: rgb(189, 54, 20);
+}
+
+.incbtn {
+    background-color: rgb(189, 54, 20);
+}
+
+.resetbtn {
+    background-color: rgb(189, 54, 20);
+}
+
+.decbtn {
+    background-color: rgb(189, 54, 20);
+}
+
+.btn:hover {
+    background-color: rgb(252, 252, 252);
+    color: rgb(189, 54, 20);
+}
+
+/* 📱 Mobile (≤ 480px) */
+@media (max-width: 480px) {
+    .box {
+        width: 92vw;
+        border-width: 8px;
+        padding: 15px;
+    }
+
+    .ct {
+        gap: 5px;
+        padding: 10px 0;
+    }
+
+    .num {
+        font-size: clamp(3rem, 20vw, 5rem);
+    }
+
+    .btn {
+        min-width: 80px;
+        max-width: 130px;
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+
+    .btns {
+        gap: 8px;
+        padding-top: 15px;
+    }
+}
+
+/* 📱 Tablet (481px – 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+    .box {
+        width: 75vw;
+        border-width: 10px;
+    }
+
+    .num {
+        font-size: clamp(4rem, 18vw, 7rem);
+    }
+
+    .btn {
+        min-width: 90px;
+        max-width: 140px;
+    }
+}
+
+/* 💻 Small desktop (769px – 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .box {
+        width: 60vw;
+    }
+}
